@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тихие стены НН — примеры контента</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold:    #C8A96E;
+  --dark:    #1C1C1E;
+  --bg:      #F5F0EB;
+  --bg-warm: #EDE6DC;
+  --grey:    #4A4A4A;
+  --muted:   #7A7570;
+  --divider: rgba(28,28,30,0.1);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Manrope', sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  padding: 96px 80px 80px;
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 80px;
+  align-items: center;
+  border-bottom: 1px solid rgba(245,240,235,0.07);
+}
+.hero-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 24px;
+}
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 62px;
+  font-weight: 700;
+  color: var(--bg);
+  line-height: 1.0;
+  letter-spacing: -0.01em;
+  margin-bottom: 20px;
+}
+.hero-sub {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 21px;
+  color: var(--bg);
+  opacity: 0.5;
+  line-height: 1.5;
+}
+.hero-logo img {
+  width: 100%;
+  border-radius: 2px;
+  display: block;
+}
+
+/* INTRO */
+.intro {
+  padding: 64px 80px;
+  background: var(--bg-warm);
+  border-bottom: 1px solid var(--divider);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+.intro-block {}
+.intro-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+.intro-text {
+  font-size: 16px;
+  color: var(--grey);
+  line-height: 1.7;
+}
+.intro-text li {
+  padding-left: 16px;
+  position: relative;
+  margin-bottom: 8px;
+  list-style: none;
+}
+.intro-text li::before { content: '-'; position: absolute; left: 0; color: var(--gold); }
+
+/* POSTS GRID */
+.posts {
+  padding: 80px;
+  background: var(--bg);
+}
+.posts-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+.divider {
+  width: 40px;
+  height: 1px;
+  background: var(--gold);
+  margin-bottom: 56px;
+}
+.posts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+.post-item {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 0;
+  background: var(--bg-warm);
+  border-radius: 2px;
+  overflow: hidden;
+  border: 1px solid var(--divider);
+}
+.post-item > div {
+  padding: 28px 28px 32px;
+}
+.post-img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  display: block;
+}
+.post-topic {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+.post-text {
+  font-size: 15px;
+  color: var(--grey);
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+.post-cta {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* OUTRO */
+.outro {
+  padding: 72px 80px;
+  background: var(--dark);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.outro-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: var(--bg);
+  opacity: 0.9;
+}
+.outro-sub {
+  font-size: 15px;
+  color: var(--bg);
+  opacity: 0.35;
+  margin-top: 6px;
+}
+.outro-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  color: var(--gold);
+  opacity: 0.5;
+  text-align: right;
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <p class="hero-label">Тихие стены · Нижний Новгород</p>
+    <h1 class="hero-title">Контент,<br>который читают</h1>
+    <p class="hero-sub">Посты в твоём голосе — каждый месяц, без участия в написании.</p>
+  </div>
+  <div class="hero-logo">
+    <img src="images/logo-nn.jpeg" alt="Тихие стены НН">
+  </div>
+</div>
+
+<!-- INTRO -->
+<div class="intro">
+  <div class="intro-block">
+    <p class="intro-label">Что это такое</p>
+    <p class="intro-text">Ежемесячный контент для твоего Telegram-канала — тексты и визуальные обложки в голосе Кати Алпатовой, обученные на реальных постах канала.</p>
+  </div>
+  <div class="intro-block">
+    <p class="intro-label">Что получаешь каждый месяц</p>
+    <ul class="intro-text">
+      <li>8-16 готовых постов в твоём голосе</li>
+      <li>Визуальные обложки в палитре бренда</li>
+      <li>Контент-план — темы согласуешь раз</li>
+      <li>Проверка на AI-паттерны — текст звучит живо</li>
+    </ul>
+  </div>
+</div>
+
+<!-- POSTS -->
+<div class="posts">
+  <p class="posts-label">Примеры постов</p>
+  <div class="divider"></div>
+
+  <div class="posts-grid">
+
+    <div class="post-item">
+      <img class="post-img" src="images/post-interior.jpeg" alt="Интерьер">
+      <div>
+        <p class="post-topic">Акустика / настроение</p>
+        <p class="post-text">В новостройках звук живёт по-своему. Высокие потолки, ровные бетонные стены — голос улетает в потолок и возвращается обратно, кино в зале слышно в спальне.<br><br>Это не планировка плохая. Это эхо.<br><br>Наш текстиль убирает до 70% реверберации — именно то "летающее" ощущение звука, которое раздражает.</p>
+        <p class="post-cta">Покажу объекты с замерами до и после →</p>
+      </div>
+    </div>
+
+    <div class="post-item">
+      <img class="post-img" src="images/post-silence.jpeg" alt="Тишина">
+      <div>
+        <p class="post-topic">Позиционирование</p>
+        <p class="post-text">Архитектурный текстиль в частном доме — это не просто "красиво". В доме звук живёт по своим законам, высокие потолки и большие пространства создают эхо, которое преследует.<br><br>Наш текстиль гасит лишние отражения и делает дом комфортным для слуха — тихим в хорошем смысле.<br><br>И визуальная красота — безупречные плоскости, глубокие фактуры, стены которые хочется трогать.</p>
+        <p class="post-cta">Образцы привожу на встречу →</p>
+      </div>
+    </div>
+
+    <div class="post-item">
+      <img class="post-img" src="images/post-texture.jpeg" alt="Фактура">
+      <div>
+        <p class="post-topic">Продукт / материал</p>
+        <p class="post-text">Первое, что делают все на объекте — проводят рукой по стене.<br><br>Это рефлекс. Потому что на ощупь это не похоже ни на что в обычном ремонте.<br><br>Обои через 5-7 лет дают пузыри, выгорают, рвутся при переклейке. Архитектурный текстиль — это каркас и натянутая ткань, 100% полиэстер, не приклеен, снимается и возвращается, срок службы 30 лет.</p>
+        <p class="post-cta">Можно потрогать — привожу образцы →</p>
+      </div>
+    </div>
+
+    <div class="post-item">
+      <img class="post-img" src="images/katya-photo.jpeg" alt="Катя">
+      <div>
+        <p class="post-topic">Личное / знакомство</p>
+        <p class="post-text">Меня зовут Катя, и я занимаюсь стенами. Звучит как начало странного монолога.<br><br>Три года назад увидела архитектурный текстиль на объекте впервые и спросила: "А почему об этом никто не знает?" Люди красят, шпаклюют по второму разу — а тут материал, который живёт 30 лет и гасит шум.<br><br>Люблю задачки со звёздочкой. Если у тебя такой объект — приходи.</p>
+        <p class="post-cta">Написать →</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- OUTRO -->
+<div class="outro">
+  <div>
+    <p class="outro-title">Тихие стены · Нижний Новгород</p>
+    <p class="outro-sub">Апрель 2026</p>
+  </div>
+  <p class="outro-brand">Фабрика контента</p>
+</div>
+
+</body>
+</html>
